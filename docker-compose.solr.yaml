@@ -52,8 +52,7 @@ services:
       HTTP_EXPOSE: 8983:8983
       HTTPS_EXPOSE: 8943:8983
     volumes:
-      - .:/mnt/ddev_config
-      - ddev-global-cache:/mnt/ddev-global-cache
+      - .:/mnt/ddev_config:ro
       - ./solr/lib:/opt/solr/modules/ddev/lib
       - solr:/var/solr
     command:
